@@ -1,0 +1,18 @@
+aws:
+  profile: backup-cli
+  region: ap-south-1
+  bucket: YOUR-BUCKET-NAME
+  prefix: backups/
+
+backup:
+   source_dir: ~/test_data
+   archive_name: myapp
+   retention: 3
+
+restore:
+  target_dir: ~/restored
+
+logging:
+
+  file: logs/backup.log
+  level: INFO
